@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "determinant_third_forms/1.0.0": {
+        "runtime": {
+          "determinant_third_forms.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "determinant_third_forms/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

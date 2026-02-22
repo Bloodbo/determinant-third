@@ -1,0 +1,14 @@
+D:\programming\training programm C#\determinant_third_forms\determinant_third_forms\bin\Debug\net10.0\determinant_third_forms.exe
+D:\programming\training programm C#\determinant_third_forms\determinant_third_forms\bin\Debug\net10.0\determinant_third_forms.deps.json
+D:\programming\training programm C#\determinant_third_forms\determinant_third_forms\bin\Debug\net10.0\determinant_third_forms.runtimeconfig.json
+D:\programming\training programm C#\determinant_third_forms\determinant_third_forms\bin\Debug\net10.0\determinant_third_forms.dll
+D:\programming\training programm C#\determinant_third_forms\determinant_third_forms\bin\Debug\net10.0\determinant_third_forms.pdb
+D:\programming\training programm C#\determinant_third_forms\determinant_third_forms\obj\Debug\net10.0\determinant_third_forms.GeneratedMSBuildEditorConfig.editorconfig
+D:\programming\training programm C#\determinant_third_forms\determinant_third_forms\obj\Debug\net10.0\determinant_third_forms.AssemblyInfoInputs.cache
+D:\programming\training programm C#\determinant_third_forms\determinant_third_forms\obj\Debug\net10.0\determinant_third_forms.AssemblyInfo.cs
+D:\programming\training programm C#\determinant_third_forms\determinant_third_forms\obj\Debug\net10.0\determinant_third_forms.csproj.CoreCompileInputs.cache
+D:\programming\training programm C#\determinant_third_forms\determinant_third_forms\obj\Debug\net10.0\determinant_third_forms.dll
+D:\programming\training programm C#\determinant_third_forms\determinant_third_forms\obj\Debug\net10.0\refint\determinant_third_forms.dll
+D:\programming\training programm C#\determinant_third_forms\determinant_third_forms\obj\Debug\net10.0\determinant_third_forms.pdb
+D:\programming\training programm C#\determinant_third_forms\determinant_third_forms\obj\Debug\net10.0\determinant_third_forms.genruntimeconfig.cache
+D:\programming\training programm C#\determinant_third_forms\determinant_third_forms\obj\Debug\net10.0\ref\determinant_third_forms.dll
